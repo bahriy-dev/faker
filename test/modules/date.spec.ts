@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { FakerError, SimpleFaker, allLocales, faker, fakerAZ } from '../../src';
+import { FakerError, SimpleFaker, allLocales, faker, fakerRU } from '../../src';
 import { seededTests } from '../support/seeded-runs';
 import { times } from '../support/times';
 import { MERSENNE_MAX_VALUE } from '../utils/mersenne-test-utils';
@@ -946,8 +946,8 @@ describe('date', () => {
 
         it('should return random value from date.month.wide_context array for context option', () => {
           // Use a locale which has a wide_context array
-          const month = fakerAZ.date.month({ context: true });
-          expect(fakerAZ.definitions.date.month.wide_context).toContain(month);
+          const month = fakerRU.date.month({ context: true });
+          expect(fakerRU.definitions.date.month.wide_context).toContain(month);
         });
 
         it('should return random value from date.month.abbr array for abbreviated option', () => {
@@ -956,12 +956,12 @@ describe('date', () => {
         });
 
         it('should return random value from date.month.abbr_context array for abbreviated and context option', () => {
-          // Use a locale (e.g. az) which has a wide_context array
-          const month = fakerAZ.date.month({
+          // Use a locale (e.g. ru) which has a wide_context array
+          const month = fakerRU.date.month({
             abbreviated: true,
             context: true,
           });
-          expect(fakerAZ.definitions.date.month.abbr_context).toContain(month);
+          expect(fakerRU.definitions.date.month.abbr_context).toContain(month);
         });
 
         it('should return random value from date.month.wide array for context option when date.month.wide_context array is missing', () => {
@@ -984,9 +984,9 @@ describe('date', () => {
         });
 
         it('should return random value from date.weekday.wide_context array for context option', () => {
-          // Use a locale (e.g. az) which has a wide_context array
-          const weekday = fakerAZ.date.weekday({ context: true });
-          expect(fakerAZ.definitions.date.weekday.wide_context).toContain(
+          // Use a locale (e.g. ru) which has a wide_context array
+          const weekday = fakerRU.date.weekday({ context: true });
+          expect(fakerRU.definitions.date.weekday.wide_context).toContain(
             weekday
           );
         });
@@ -997,12 +997,12 @@ describe('date', () => {
         });
 
         it('should return random value from date.weekday.abbr_context array for abbreviated and context option', () => {
-          // Use a locale (e.g. az) which has a abbr_context array
-          const weekday = fakerAZ.date.weekday({
+          // Use a locale (e.g. ru) which has a abbr_context array
+          const weekday = fakerRU.date.weekday({
             abbreviated: true,
             context: true,
           });
-          expect(fakerAZ.definitions.date.weekday.abbr_context).toContain(
+          expect(fakerRU.definitions.date.weekday.abbr_context).toContain(
             weekday
           );
         });
